@@ -44,6 +44,11 @@ const Footer: React.FC = () => {
                   Consultation
                 </Link>
               </li>
+              <li>
+                <Link to="/pricing" className="muted-text">
+                  Pricing
+                </Link>
+              </li>
             </ul>
           </div>
 

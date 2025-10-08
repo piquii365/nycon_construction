@@ -13,6 +13,7 @@ const Header: React.FC = () => {
     { path: "/shops", label: "Shops" },
     { path: "/boq", label: "BOQ" },
     { path: "/consultation", label: "Consultation" },
+    { path: "/pricing", label: "Pricing" },
   ];
 
   const isActive = (path: string) => location.pathname === path;

@@ -58,6 +58,7 @@ const Home: React.FC = () => {
     <div>
       {/* Hero Section */}
       <section
+        className="fade-in"
         style={{
           background: `linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%)`,
           color: "white",
@@ -185,7 +186,7 @@ const Home: React.FC = () => {
                 style={{ textDecoration: "none" }}
               >
                 <div
-                  className="card"
+                  className="card fade-in"
                   style={{
                     backgroundColor: "white",
                     padding: "2rem",
@@ -194,6 +195,7 @@ const Home: React.FC = () => {
                     display: "flex",
                     flexDirection: "column",
                     transition: "all 0.3s ease",
+                    animationDelay: `${index * 0.1}s`,
                   }}
                 >
                   <div
