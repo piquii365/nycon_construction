@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme variables and Tailwind-friendly CSS variables */
+:root {
+  /* Accent palette */
+  --accent-1: #413b61; /* purple gray */
+  --accent-2: #ae7dac; /* mauve */
+  --cta: #f1916d; /* coral */
+  --soft: #f3dadf; /* light pink */
+
+  /* Main brand background requested */
+  --brand-bg: #0d2750;
+}
+
+/* Light theme */
+:root.light {
+  --bg: #ffffff;
+  --text: #03122f;
+  --muted: #19305c;
+  --card: #ffffff;
+  --border: #e6d7df;
+}
+
+/* Dark theme (default uses requested brand background) */
+:root.dark {
+  --bg: var(--brand-bg);
+  --text: #f3dadf;
+  --muted: #ae7dac;
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.06);
+}
+
+/* Default to dark theme */
+:root {
+  color-scheme: dark;
+}
+
+/* Basic resets to work with Tailwind */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply antialiased;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility component classes */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.card {
+  background-color: var(--card);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+}
+
+.btn-primary {
+  background-color: var(--cta);
+  color: white;
+}
+
+.muted-text {
+  color: var(--muted);
+}
+
+.brand-bg {
+  background-color: var(--brand-bg);
+}
